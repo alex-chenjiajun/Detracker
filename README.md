@@ -28,10 +28,10 @@ To provide stable and flexible access, we offer multiple download mirrors.
 
 | Subset | Description | Hugging Face | Google Drive | Baidu Netdisk |
 | :---: | :--- | :---: | :---: | :---: |
-| **U1** | 1 pixel/frame displacement | [Download](https://huggingface.co/datasets/AlexChenWhu/SDM-Car-SU/resolve/main/U1.zip?download=true) | [Download](https://drive.google.com/file/d/1EQzYME_lTJHzJpbm7pomoHtu4TYQBvBP/view?usp=sharing) | [Download](https://pan.baidu.com/s/1gCjNC8X6IZdYGeb-hyPBqw?pwd=2026) |
-| **U2** | 2 pixels/frame displacement | [Download](https://huggingface.co/datasets/AlexChenWhu/SDM-Car-SU/resolve/main/U2.zip?download=true) | [Download](https://drive.google.com/file/d/1t_223FZR8cTcuPIsGutCTJ8CUEzqJoho/view?usp=sharing) | [Download](https://pan.baidu.com/s/12e7BzOQPgMQafvl8LZyJZQ?pwd=2026) |
-| **U3** | 3 pixels/frame displacement | [Download](https://huggingface.co/datasets/AlexChenWhu/SDM-Car-SU/resolve/main/U3.zip?download=true) | [Download](https://drive.google.com/file/d/1LHnR25kgemRmRE15kgkleTKY2gDzn22X/view?usp=sharing)| [Download](https://pan.baidu.com/s/1SC5SwCtu5tu0-bY82YYkgQ?pwd=2026) |
-| **Merge** | Union of U1, U2, and U3 | [Download](https://huggingface.co/datasets/AlexChenWhu/SDM-Car-SU/resolve/main/Merge.zip?download=true) | [Download](https://drive.google.com/file/d/15PX6qaUK5IRZADBpUK62oHCEUonQsFM9/view?usp=sharing) | [Download](https://pan.baidu.com/s/1SOeiJ-EZkccrbGT-W8jgsQ?pwd=2026) |
+| **U1** | 1 pixel/frame displacement | [Download](https://huggingface.co/datasets/AlexChenWhu/SDM-Car-SU/resolve/main/U1.zip?download=true) | [Download](https://drive.google.com/file/d/1EQzYME_lTJHzJpbm7pomoHtu4TYQBvBP/view?usp=sharing) | [Download](https://pan.baidu.com/s/18Xjcx4bTMKDbWR0Vn3yC5Q?pwd=2026) |
+| **U2** | 2 pixels/frame displacement | [Download](https://huggingface.co/datasets/AlexChenWhu/SDM-Car-SU/resolve/main/U2.zip?download=true) | [Download](https://drive.google.com/file/d/1t_223FZR8cTcuPIsGutCTJ8CUEzqJoho/view?usp=sharing) | [Download](https://pan.baidu.com/s/1I1fsbNms8oH_khRkEzCZuw?pwd=2026) |
+| **U3** | 3 pixels/frame displacement | [Download](https://huggingface.co/datasets/AlexChenWhu/SDM-Car-SU/resolve/main/U3.zip?download=true) | [Download](https://drive.google.com/file/d/1LHnR25kgemRmRE15kgkleTKY2gDzn22X/view?usp=sharing)| [Download](https://pan.baidu.com/s/1GLrSXT4is0WnSx4kvnc6YQ?pwd=2026) |
+| **Merge** | Union of U1, U2, and U3 | [Download](https://huggingface.co/datasets/AlexChenWhu/SDM-Car-SU/resolve/main/Merge.zip?download=true) | [Download](https://drive.google.com/file/d/15PX6qaUK5IRZADBpUK62oHCEUonQsFM9/view?usp=sharing) | [Download](https://pan.baidu.com/s/1jaFTOcfAhqUGBv0jq1foIg?pwd=2026) |
 
 ```text
 SDM-Car-SU/
